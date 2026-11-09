@@ -654,7 +654,7 @@
       {
         "filename": "worldclockv1.kicad_sch",
         "name": "worldclockv1",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "535d2189-216d-4902-a433-29ee220a5002"
       }
     ],
     "used_designators": "",
@@ -663,7 +663,7 @@
   "sheets": [
     [
       "535d2189-216d-4902-a433-29ee220a5002",
-      "Root"
+      "worldclockv1"
     ],
     [
       "8ddc645a-6419-406d-9ff8-2545978192c7",

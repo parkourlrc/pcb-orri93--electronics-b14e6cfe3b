@@ -1,6 +1,20 @@
 # STM32CubeIDE
 .settings/
-#.metadata/
+.metadata/
+
+# ESP-IDF managed components
+managed_components/
+
+# ESP-IDF dependencies lock file
+dependencies.lock
+
+# ESP-IDF Python environment
+.python_env/
+
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
 
 # Build output
 Debug/
